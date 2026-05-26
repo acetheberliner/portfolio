@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Tommaso Bagnolini | Web Developer & Digital Presence</title>
+  <meta
+    name="description"
+    content="Siti web, landing page, siti vetrina e materiali digitali per attività, professionisti e progetti che vogliono migliorare la propria presenza online."
+  />
+  <meta name="author" content="Tommaso Bagnolini" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Tommaso Bagnolini | Web Developer" />
+  <meta
+    property="og:description"
+    content="Realizzo siti web moderni, veloci e curati per attività che vogliono presentarsi meglio online."
+  />
+  <meta property="og:type" content="website" />
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script defer src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="./js/index.js"></script>
+</head>
+
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#home" class="brand" aria-label="Torna alla home">
+      <img src="./assets/images/pfp.jpeg" alt="TB" class="brand-mark" />
+      <span class="brand-text">
+        <strong>Tommaso Bagnolini</strong>
+        <small>Web Developer</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigazione principale">
+      <a href="#works">Progetti</a>
+      <a href="#services">Servizi</a>
+      <a href="#process">Metodo</a>
+      <a href="#contact">Contatti</a>
+    </nav>
+
+    <a class="header-cta" href="#contact">Parliamone</a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Apri menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#works">Progetti</a>
+    <a href="#services">Servizi</a>
+    <a href="#process">Metodo</a>
+    <a href="#contact">Contatti</a>
+  </div>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-bg"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Frontend • Landing page • Siti vetrina</p>
+
+          <h1>
+            Vuoi fare bella figura online?
+          </h1>
+
+          <p class="hero-text">
+            Realizzo esperienze web moderne per attività, professionisti e piccoli brand che vogliono presentarsi meglio online, comunicare valore e trasformare una visita in un contatto reale.
+          </p>
+
+            <div class="hero-actions">
+                <a href="#works" class="btn btn-primary">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Vedi i lavori</span>
+                </a>
+
+                <a href="#contact" class="btn btn-secondary">
+                    <i data-lucide="sparkles"></i>
+                    <span>Inizia un progetto</span>
+                </a>
+            </div>
+
+          <div class="hero-proof">
+            <span>Già online</span>
+            <strong>2 siti già pubblicati</strong>
+            <!-- <span>Briefing cliente strutturato</span> -->
+          </div>
+        </div>
+
+        <div class="hero-panel reveal">
+          <div class="panel-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="panel-content">
+            <p class="panel-label">Focus</p>
+            <h2>Siti curati, semplici da capire</h2>
+
+            <div class="panel-stack">
+              <article>
+                <span class="feature-icon">
+                  <i data-lucide="smartphone"></i>
+                </span>
+                <strong>Design responsive</strong>
+                <small>Esperienze fluide su mobile, desktop e tablet.</small>
+              </article>
+
+              <article>
+                <span class="feature-icon">
+                  <i data-lucide="message-circle"></i>
+                </span>
+                <strong>Contatti semplici</strong>
+                <small>CTA, WhatsApp, mappe e percorsi chiari verso la richiesta.</small>
+              </article>
+
+              <article>
+                <span class="feature-icon">
+                  <i data-lucide="sparkles"></i>
+                </span>
+                <strong>Identità visiva</strong>
+                <small>Layout, testi e dettagli pensati per rendere il progetto riconoscibile.</small>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-marquee" aria-hidden="true">
+        <div>
+          <span>Siti vetrina</span>
+          <span>Landing page</span>
+          <span>Menu digitali</span>
+          <span>Gallery immersive</span>
+          <span>SEO base</span>
+          <span>Hosting setup</span>
+          <span>Siti vetrina</span>
+          <span>Landing page</span>
+          <span>Menu digitali</span>
+          <span>Gallery immersive</span>
+          <span>SEO base</span>
+          <span>Hosting setup</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-section">
+      <div class="container intro-grid">
+        <div class="section-kicker reveal">
+          <span>Non solo codice</span>
+        </div>
+
+        <div class="intro-copy reveal">
+          <h2>
+            Prima impressione, contatto reale.
+          </h2>
+
+          <p>
+            Un sito non deve solo “esserci”. Deve far capire chi sei, cosa offri, perché sceglierti e come contattarti senza fatica. Per questo progetto ogni sezione con un obiettivo preciso: informare, valorizzare e guidare l’utente.
+          </p>
+
+          <p>
+            Lavoro su progetti piccoli ma curati: attività locali, case vacanza, associazioni, professionisti, locali e brand personali che vogliono una presenza online più credibile, ordinata e riconoscibile.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works-section" id="works">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Progetti realizzati</p>
+          <h2>Progetti online, pensati per essere usati davvero.</h2>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card reveal">
+            <div class="work-visual casa">
+              <div class="browser-bar">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <div class="mock-content">
+                <span>Casa Salento</span>
+                <strong>Vacation landing</strong>
+              </div>
+            </div>
+
+            <div class="work-info">
+              <p class="work-type">Casa vacanze • Sito vetrina</p>
+
+              <h3>Casa Salento</h3>
+
+              <p>
+                Landing page pensata per valorizzare una struttura turistica, presentare ambienti e informazioni utili e facilitare le richieste dirette senza passaggi inutili.
+              </p>
+
+                <div class="work-features">
+                <div>
+                    <i data-lucide="smartphone"></i>
+                    <span>Design responsive</span>
+                </div>
+
+                <div>
+                    <i data-lucide="images"></i>
+                    <span>Gallery fotografica</span>
+                </div>
+
+                <div>
+                    <i data-lucide="message-circle"></i>
+                    <span>Contatti rapidi</span>
+                </div>
+
+                <div>
+                    <i data-lucide="mouse-pointer-click"></i>
+                    <span>Struttura orientata alla richiesta</span>
+                </div>
+                </div>
+
+              <a
+                href="https://casasalento.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                Visita il sito
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-visual cycling">
+              <div class="browser-bar">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <div class="mock-content">
+                <span>Ars et Robur</span>
+                <strong>Cycling team website</strong>
+              </div>
+            </div>
+
+            <div class="work-info">
+              <p class="work-type">Associazione sportiva • Sito ufficiale</p>
+
+              <h3>GS Ars et Robur Cesena</h3>
+
+              <p>
+                Sito ufficiale per una squadra ciclistica storica: identità visiva, gallery dinamica, locandine aggiornabili, sponsor, contatti social e struttura SEO di base.
+              </p>
+
+                <div class="work-features">
+                <div>
+                    <i data-lucide="images"></i>
+                    <span>Gallery dinamica</span>
+                </div>
+
+                <div>
+                    <i data-lucide="file-image"></i>
+                    <span>Locandine aggiornabili</span>
+                </div>
+
+                <div>
+                    <i data-lucide="badge-check"></i>
+                    <span>Sponsor carousel</span>
+                </div>
+
+                <div>
+                    <i data-lucide="search-check"></i>
+                    <span>SEO setup e immagini ottimizzate</span>
+                </div>
+                </div>
+
+              <a
+                href="https://www.gsarsetrobur-cesena.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                Visita il sito
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Servizi</p>
+          <h2>Soluzioni digitali snelle, curate e concrete.</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-icon">
+              <i data-lucide="layout-template"></i>
+            </span>
+            <h3>Landing page</h3>
+            <p>
+              Pagine singole moderne, pensate per presentare un progetto, raccontare un’offerta e guidare l’utente verso una richiesta o un contatto.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon">
+              <i data-lucide="monitor-smartphone"></i>
+            </span>
+            <h3>Siti vetrina</h3>
+            <p>
+              Siti completi per attività, professionisti e associazioni: chi sei, cosa fai, servizi, immagini, contatti e informazioni principali.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon">
+              <i data-lucide="qr-code"></i>
+            </span>
+            <h3>Menu e PDF digitali</h3>
+            <p>
+              Menu, brochure e materiali consultabili online o tramite QR code, curati graficamente e facili da aggiornare nel tempo.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon">
+              <i data-lucide="wand-sparkles"></i>
+            </span>
+            <h3>Restyling online</h3>
+            <p>
+              Revisione di testi, sezioni, immagini, CTA e impatto visivo per rendere la comunicazione digitale più chiara e credibile.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section method-section" id="process">
+      <div class="container method-grid">
+        <div class="method-copy reveal">
+          <p class="eyebrow">Metodo</p>
+
+          <h2>
+            Un processo ordinato, dall’idea alla pubblicazione.
+          </h2>
+
+          <p>
+            Ogni progetto parte da un briefing strutturato: raccolgo obiettivi, contenuti, immagini, loghi, riferimenti visivi, funzionalità e priorità. Questo riduce confusione, revisioni inutili e materiali dispersi.
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <article>
+            <span>01</span>
+            <div>
+              <h3>Briefing</h3>
+              <p>
+                Raccolta ordinata di informazioni, testi, immagini, loghi, reference e obiettivi del progetto.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span>02</span>
+            <div>
+              <h3>Direzione</h3>
+              <p>
+                Definizione di struttura, stile, tono, sezioni, priorità comunicative e materiali necessari.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span>03</span>
+            <div>
+              <h3>Sviluppo</h3>
+              <p>
+                Realizzazione responsive con attenzione a performance, mobile, accessibilità base e dettagli visivi.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span>04</span>
+            <div>
+              <h3>Pubblicazione</h3>
+              <p>
+                Deploy, dominio, hosting, controlli finali e supporto per eventuali piccole revisioni.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section numbers-section">
+      <div class="container numbers-grid">
+        <article class="number-card reveal">
+          <strong>2</strong>
+          <span>Siti pubblicati</span>
+        </article>
+
+        <article class="number-card reveal">
+          <strong>100%</strong>
+          <span>Responsive</span>
+        </article>
+
+        <article class="number-card reveal">
+          <strong>1</strong>
+          <span>Briefing strutturato</span>
+        </article>
+
+        <article class="number-card reveal">
+          <strong>∞</strong>
+          <span>Cura per i dettagli</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about-section">
+      <div class="container about-grid">
+        <div class="about-card reveal">
+          <p class="eyebrow">Profilo</p>
+
+          <h2>
+            Sviluppo web con sensibilità visiva.
+          </h2>
+        </div>
+
+        <div class="about-copy reveal">
+          <p>
+            Mi occupo di frontend e sviluppo web, con particolare attenzione alla parte visiva, alla struttura dei contenuti e all’esperienza utente. Il mio obiettivo non è riempire pagine, ma costruire presenze digitali ordinate, moderne e utili.
+          </p>
+
+          <p>
+            Mi piace trasformare idee grezze in progetti concreti: un sito per farsi trovare, una landing per ricevere richieste, un menu digitale, una pagina portfolio o un piccolo sistema di contenuti aggiornabile.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Responsive design</span>
+            <span>SEO base</span>
+            <span>Hosting setup</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-box reveal">
+        <p class="eyebrow">Contatti</p>
+
+        <h2>
+            Raccontami Il Tuo Progetto
+        </h2>
+
+        <p>
+          Che si tratti di una landing page, un sito vetrina, un menu digitale o un restyling, partiamo da quello che ti serve davvero e costruiamo una soluzione chiara, curata e sostenibile.
+        </p>
+
+        <div class="contact-actions">
+            <a
+              href="https://wa.me/393401584862?text=Ciao%20Tommaso%2C%20vorrei%20parlarti%20di%20un%20progetto%20web."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <i class="bi bi-whatsapp"></i>
+              <span>Scrivimi su WhatsApp</span>
+            </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo" aria-label="Torna alla home">
+              <img src="./assets/images/pfp.jpeg" alt="Tommaso Bagnolini" />
+              <span>
+                <strong>Tommaso Bagnolini</strong>
+                <small>Web Developer</small>
+              </span>
+            </a>
+
+            <p>
+              Progetto e sviluppo siti web, landing page e materiali digitali per attività che vogliono comunicare meglio online.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Navigazione</h3>
+
+            <a href="#works">
+              <i data-lucide="layout-dashboard"></i>
+              <span>Progetti</span>
+            </a>
+
+            <a href="#services">
+              <i data-lucide="layers-3"></i>
+              <span>Servizi</span>
+            </a>
+
+            <a href="#process">
+              <i data-lucide="route"></i>
+              <span>Metodo</span>
+            </a>
+
+            <a href="#contact">
+              <i data-lucide="send"></i>
+              <span>Contatti</span>
+            </a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contatti</h3>
+
+            <a href="mailto:tommy.bagnolini@gmail.com">
+              <i data-lucide="mail"></i>
+              <span>Email</span>
+            </a>
+
+            <a
+              href="https://wa.me/393401584862?text=Ciao%20Tommaso%2C%20vorrei%20parlarti%20di%20un%20progetto%20web."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+
+            <a
+              href="https://github.com/tommy-bagnolini"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-github"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <div class="footer-cta">
+            <span>Hai un’idea?</span>
+            <strong>Trasformiamola in una presenza online più chiara.</strong>
+
+            <a href="#contact" class="footer-btn">
+              <span>Parliamone</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="year"></span> Tommaso Bagnolini. Tutti i diritti riservati.</p>
+
+          <a href="#home" class="back-top">
+            <span>Torna su</span>
+            <i data-lucide="arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>
