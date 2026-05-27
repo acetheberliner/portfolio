@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Tommaso Bagnolini | Web Developer & Digital Presence</title>
+  
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+
   <meta
     name="description"
     content="Siti web, landing page, siti vetrina e materiali digitali per attività, professionisti e progetti che vogliono migliorare la propria presenza online."
@@ -19,11 +24,8 @@
   />
   <meta property="og:type" content="website" />
 
-    <link
-        rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    />
-
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  
   <link rel="stylesheet" href="./css/styles.css" />
   <script defer src="https://unpkg.com/lucide@latest"></script>
   <script defer src="./js/index.js"></script>
@@ -43,13 +45,31 @@
     </a>
 
     <nav class="nav-links" aria-label="Navigazione principale">
-      <a href="#works">Progetti</a>
-      <a href="#services">Servizi</a>
-      <a href="#process">Metodo</a>
-      <a href="#contact">Contatti</a>
+      <a href="#works">
+        <i data-lucide="layout-grid"></i>
+        <span>Progetti</span>
+      </a>
+
+      <a href="#services">
+        <i data-lucide="layers-3"></i>
+        <span>Servizi</span>
+      </a>
+
+      <a href="#process">
+        <i data-lucide="route"></i>
+        <span>Metodo</span>
+      </a>
+
+      <a href="#contact">
+        <i data-lucide="send"></i>
+        <span>Contatti</span>
+      </a>
     </nav>
 
-    <a class="header-cta" href="#contact">Parliamone</a>
+    <a class="header-cta" href="#contact">
+      <i data-lucide="messages-square"></i>
+      <span>Parliamone</span>
+    </a>
 
     <button class="menu-btn" id="menuBtn" aria-label="Apri menu">
       <span></span>
@@ -58,10 +78,22 @@
   </header>
 
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#works">Progetti</a>
-    <a href="#services">Servizi</a>
-    <a href="#process">Metodo</a>
-    <a href="#contact">Contatti</a>
+    <a href="#works">
+      <i data-lucide="layout-grid"></i>
+      <span>Progetti</span>
+    </a>
+    <a href="#services">
+      <i data-lucide="layers-3"></i>
+      <span>Servizi</span>
+    </a>
+    <a href="#process">
+      <i data-lucide="route"></i>
+      <span>Metodo</span>
+    </a>
+    <a href="#contact">
+      <i data-lucide="send"></i>
+      <span>Contatti</span>
+    </a>
   </div>
 
   <main>
@@ -77,7 +109,7 @@
           </h1>
 
           <p class="hero-text">
-            Realizzo esperienze web moderne per attività, professionisti e piccoli brand che vogliono presentarsi meglio online, comunicare valore e trasformare una visita in un contatto reale.
+            Realizzo esperienze web moderne per attività, professionisti e piccoli brand che vogliono presentarsi meglio online, comunicare valore e trasformare una visita in un contatto reale
           </p>
 
             <div class="hero-actions">
@@ -116,7 +148,7 @@
                   <i data-lucide="smartphone"></i>
                 </span>
                 <strong>Design responsive</strong>
-                <small>Esperienze fluide su mobile, desktop e tablet.</small>
+                <small>Esperienze fluide su mobile, desktop e tablet</small>
               </article>
 
               <article>
@@ -124,7 +156,7 @@
                   <i data-lucide="message-circle"></i>
                 </span>
                 <strong>Contatti semplici</strong>
-                <small>CTA, WhatsApp, mappe e percorsi chiari verso la richiesta.</small>
+                <small>CTA, WhatsApp, mappe e percorsi chiari verso la richiesta</small>
               </article>
 
               <article>
@@ -132,7 +164,7 @@
                   <i data-lucide="sparkles"></i>
                 </span>
                 <strong>Identità visiva</strong>
-                <small>Layout, testi e dettagli pensati per rendere il progetto riconoscibile.</small>
+                <small>Layout, testi e dettagli pensati per rendere il progetto riconoscibile</small>
               </article>
             </div>
           </div>
@@ -161,19 +193,57 @@
       <div class="container intro-grid">
         <div class="section-kicker reveal">
           <span>Non solo codice</span>
+
+          <div class="intro-visual" aria-hidden="true">
+            <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="introCardGradient" x1="58" y1="42" x2="270" y2="276" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFD43B" stop-opacity="0.28"/>
+                  <stop offset="0.55" stop-color="#6C4CFF" stop-opacity="0.18"/>
+                  <stop offset="1" stop-color="#2EE6A6" stop-opacity="0.18"/>
+                </linearGradient>
+
+                <filter id="introGlow" x="-40" y="-40" width="400" height="400" filterUnits="userSpaceOnUse">
+                  <feGaussianBlur stdDeviation="24"/>
+                </filter>
+              </defs>
+
+              <circle cx="162" cy="158" r="104" fill="#FFD43B" opacity="0.12" filter="url(#introGlow)"/>
+
+              <rect x="56" y="62" width="208" height="162" rx="28" fill="url(#introCardGradient)" stroke="rgba(255,255,255,.18)"/>
+              <rect x="78" y="88" width="74" height="12" rx="6" fill="#F4F3EF" opacity=".9"/>
+              <rect x="78" y="116" width="164" height="10" rx="5" fill="#F4F3EF" opacity=".28"/>
+              <rect x="78" y="138" width="132" height="10" rx="5" fill="#F4F3EF" opacity=".2"/>
+
+              <rect x="78" y="174" width="76" height="30" rx="15" fill="#FFD43B"/>
+              <path d="M103 189H128" stroke="#101018" stroke-width="4" stroke-linecap="round"/>
+
+              <path d="M204 176L250 222" stroke="#F4F3EF" stroke-width="5" stroke-linecap="round"/>
+              <path d="M205 176L198 228L218 212L234 248L252 238L235 203L256 199L205 176Z" fill="#F4F3EF"/>
+
+              <path d="M99 252C124 270 177 278 221 245" stroke="#2EE6A6" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+              <path d="M226 231L225 249L208 246" stroke="#2EE6A6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <circle cx="234" cy="82" r="20" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.16)"/>
+              <path d="M234 72V92M224 82H244" stroke="#FFD43B" stroke-width="4" stroke-linecap="round"/>
+
+              <circle cx="74" cy="244" r="10" fill="#FFD43B"/>
+              <circle cx="262" cy="130" r="7" fill="#2EE6A6"/>
+            </svg>
+          </div>
         </div>
 
         <div class="intro-copy reveal">
           <h2>
-            Prima impressione, contatto reale.
+            Prima impressione
           </h2>
 
           <p>
-            Un sito non deve solo “esserci”. Deve far capire chi sei, cosa offri, perché sceglierti e come contattarti senza fatica. Per questo progetto ogni sezione con un obiettivo preciso: informare, valorizzare e guidare l’utente.
+            Un sito non deve solo “esserci”. Deve far capire chi sei, cosa offri, perché sceglierti e come contattarti senza fatica. Per questo progetto ogni sezione con un obiettivo preciso: informare, valorizzare e guidare l’utente
           </p>
 
           <p>
-            Lavoro su progetti piccoli ma curati: attività locali, case vacanza, associazioni, professionisti, locali e brand personali che vogliono una presenza online più credibile, ordinata e riconoscibile.
+            Lavoro su progetti piccoli ma curati: attività locali, case vacanza, associazioni, professionisti, locali e brand personali che vogliono una presenza online più credibile, ordinata e riconoscibile
           </p>
         </div>
       </div>
@@ -183,7 +253,7 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Progetti realizzati</p>
-          <h2>Progetti online, pensati per essere usati davvero.</h2>
+          <h2>Pensati per essere usati davvero</h2>
         </div>
 
         <div class="works-grid">
@@ -195,9 +265,17 @@
                 <span></span>
               </div>
 
+              <div class="work-preview">
+                <img
+                  src="./assets/images/casasalento.png"
+                  alt="anteprima sito casa salento"
+                  loading="lazy"
+                />
+              </div>
+
               <div class="mock-content">
-                <span>Casa Salento</span>
-                <strong>Vacation landing</strong>
+                <!-- <span>Casa Salento</span> -->
+                <!-- <strong>Casa vacanze</strong> -->
               </div>
             </div>
 
@@ -207,7 +285,7 @@
               <h3>Casa Salento</h3>
 
               <p>
-                Landing page pensata per valorizzare una struttura turistica, presentare ambienti e informazioni utili e facilitare le richieste dirette senza passaggi inutili.
+                Landing page pensata per valorizzare una struttura turistica, presentare ambienti e informazioni utili e facilitare le richieste dirette senza redirect ad altri portali o piattaforme esterne
               </p>
 
                 <div class="work-features">
@@ -223,7 +301,7 @@
 
                 <div>
                     <i data-lucide="message-circle"></i>
-                    <span>Contatti rapidi</span>
+                    <span>Traduzione automatica</span>
                 </div>
 
                 <div>
@@ -252,9 +330,17 @@
                 <span></span>
               </div>
 
+              <div class="work-preview">
+                <img
+                  src="./assets/images/arsetrobur.png"
+                  alt="anteprima sito gs ars et robur cesena"
+                  loading="lazy"
+                />
+              </div>
+
               <div class="mock-content">
                 <span>Ars et Robur</span>
-                <strong>Cycling team website</strong>
+                <strong>Squadra ciclistica</strong>
               </div>
             </div>
 
@@ -264,7 +350,7 @@
               <h3>GS Ars et Robur Cesena</h3>
 
               <p>
-                Sito ufficiale per una squadra ciclistica storica: identità visiva, gallery dinamica, locandine aggiornabili, sponsor, contatti social e struttura SEO di base.
+                Sito ufficiale per una squadra ciclistica storica: identità visiva, gallery dinamica, locandine aggiornabili, sponsor, contatti social e struttura SEO di base
               </p>
 
                 <div class="work-features">
@@ -308,7 +394,7 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Servizi</p>
-          <h2>Soluzioni digitali snelle, curate e concrete.</h2>
+          <h2>Mostra chi sei e cosa offri </h2>
         </div>
 
         <div class="services-grid">
@@ -318,7 +404,7 @@
             </span>
             <h3>Landing page</h3>
             <p>
-              Pagine singole moderne, pensate per presentare un progetto, raccontare un’offerta e guidare l’utente verso una richiesta o un contatto.
+              Pagine singole moderne, pensate per presentare un progetto, raccontare un’offerta e guidare l’utente verso una richiesta o un contatto
             </p>
           </article>
 
@@ -328,7 +414,7 @@
             </span>
             <h3>Siti vetrina</h3>
             <p>
-              Siti completi per attività, professionisti e associazioni: chi sei, cosa fai, servizi, immagini, contatti e informazioni principali.
+              Siti completi per attività, professionisti e associazioni: chi sei, cosa fai, servizi, immagini, contatti e informazioni principali
             </p>
           </article>
 
@@ -338,7 +424,7 @@
             </span>
             <h3>Menu e PDF digitali</h3>
             <p>
-              Menu, brochure e materiali consultabili online o tramite QR code, curati graficamente e facili da aggiornare nel tempo.
+              Menu, brochure e materiali consultabili online o tramite QR code, curati graficamente e facili da aggiornare nel tempo
             </p>
           </article>
 
@@ -348,7 +434,7 @@
             </span>
             <h3>Restyling online</h3>
             <p>
-              Revisione di testi, sezioni, immagini, CTA e impatto visivo per rendere la comunicazione digitale più chiara e credibile.
+              Revisione di testi, sezioni, immagini, CTA e impatto visivo per rendere la comunicazione digitale più chiara e credibile
             </p>
           </article>
         </div>
@@ -360,12 +446,10 @@
         <div class="method-copy reveal">
           <p class="eyebrow">Metodo</p>
 
-          <h2>
-            Un processo ordinato, dall’idea alla pubblicazione.
-          </h2>
+          <h2>Dall’idea al lancio</h2>
 
           <p>
-            Ogni progetto parte da un briefing strutturato: raccolgo obiettivi, contenuti, immagini, loghi, riferimenti visivi, funzionalità e priorità. Questo riduce confusione, revisioni inutili e materiali dispersi.
+            Prima di progettare raccolgo tutto ciò che serve: obiettivi, testi, immagini, loghi, riferimenti visivi e funzionalità. Così ogni scelta ha una direzione chiara e il lavoro procede in modo più ordinato.
           </p>
         </div>
 
@@ -375,7 +459,7 @@
             <div>
               <h3>Briefing</h3>
               <p>
-                Raccolta ordinata di informazioni, testi, immagini, loghi, reference e obiettivi del progetto.
+                Raccolta ordinata di informazioni, testi, immagini, loghi, reference e obiettivi del progetto
               </p>
             </div>
           </article>
@@ -385,7 +469,7 @@
             <div>
               <h3>Direzione</h3>
               <p>
-                Definizione di struttura, stile, tono, sezioni, priorità comunicative e materiali necessari.
+                Definizione di struttura, stile, tono, sezioni, priorità comunicative e materiali necessari
               </p>
             </div>
           </article>
@@ -395,7 +479,7 @@
             <div>
               <h3>Sviluppo</h3>
               <p>
-                Realizzazione responsive con attenzione a performance, mobile, accessibilità base e dettagli visivi.
+                Realizzazione responsive con attenzione a performance, mobile, accessibilità base e dettagli visivi
               </p>
             </div>
           </article>
@@ -405,7 +489,7 @@
             <div>
               <h3>Pubblicazione</h3>
               <p>
-                Deploy, dominio, hosting, controlli finali e supporto per eventuali piccole revisioni.
+                Deploy, dominio, hosting, controlli finali e supporto per eventuali piccole revisioni
               </p>
             </div>
           </article>
@@ -414,26 +498,111 @@
     </section>
 
     <section class="section numbers-section">
-      <div class="container numbers-grid">
-        <article class="number-card reveal">
-          <strong>2</strong>
-          <span>Siti pubblicati</span>
-        </article>
+      <div class="container">
+        <div class="numbers-visual reveal" aria-hidden="true">
+          <svg viewBox="0 0 1120 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="numbersLineGradient" x1="100" y1="110" x2="1020" y2="110" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFD43B"/>
+                <stop offset="0.38" stop-color="#7C5CFF"/>
+                <stop offset="0.72" stop-color="#4B7BEC"/>
+                <stop offset="1" stop-color="#2EE6A6"/>
+              </linearGradient>
 
-        <article class="number-card reveal">
-          <strong>100%</strong>
-          <span>Responsive</span>
-        </article>
+              <radialGradient id="numbersGlowGradient" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 110) rotate(90) scale(95)">
+                <stop stop-color="#FFD43B" stop-opacity=".18"/>
+                <stop offset="1" stop-color="#FFD43B" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
 
-        <article class="number-card reveal">
-          <strong>1</strong>
-          <span>Briefing strutturato</span>
-        </article>
+            <rect
+              x="0.5"
+              y="20.5"
+              width="1119"
+              height="179"
+              rx="34"
+              fill="rgba(255,255,255,.022)"
+              stroke="rgba(255,255,255,.08)"
+            />
 
-        <article class="number-card reveal">
-          <strong>∞</strong>
-          <span>Cura per i dettagli</span>
-        </article>
+            <circle cx="560" cy="110" r="95" fill="url(#numbersGlowGradient)" />
+
+            <path
+              d="M76 132L96 112L110 124L132 96"
+              stroke="#FFD43B"
+              stroke-width="6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+
+            <path
+              d="M76 146H132"
+              stroke="rgba(255,212,59,.32)"
+              stroke-width="6"
+              stroke-linecap="round"
+            />
+
+            <path
+              d="M172 124C240 88 312 88 382 122C456 158 512 82 596 86C674 90 704 148 786 138C862 128 908 76 1010 102"
+              stroke="url(#numbersLineGradient)"
+              stroke-width="7"
+              stroke-linecap="round"
+            />
+
+            <circle cx="282" cy="96" r="9" fill="#FFD43B"/>
+            <circle cx="416" cy="136" r="9" fill="#FFD43B"/>
+            <circle cx="590" cy="86" r="9" fill="#FFD43B"/>
+            <circle cx="754" cy="138" r="9" fill="#FFD43B"/>
+            <circle cx="922" cy="86" r="9" fill="#2EE6A6"/>
+
+            <rect
+              x="902"
+              y="116"
+              width="88"
+              height="42"
+              rx="21"
+              fill="rgba(46,230,166,.08)"
+              stroke="rgba(46,230,166,.22)"
+            />
+
+            <path
+              d="M930 137H962"
+              stroke="#2EE6A6"
+              stroke-width="5"
+              stroke-linecap="round"
+            />
+
+            <path
+              d="M952 126L963 137L952 148"
+              stroke="#2EE6A6"
+              stroke-width="5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+
+        <div class="numbers-grid">
+          <article class="number-card reveal">
+            <strong>2</strong>
+            <span>Siti pubblicati</span>
+          </article>
+
+          <article class="number-card reveal">
+            <strong>100%</strong>
+            <span>Responsive</span>
+          </article>
+
+          <article class="number-card reveal">
+            <strong>1</strong>
+            <span>Briefing strutturato</span>
+          </article>
+
+          <article class="number-card reveal">
+            <strong>∞</strong>
+            <span>Cura per i dettagli</span>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -443,7 +612,7 @@
           <p class="eyebrow">Profilo</p>
 
           <h2>
-            Sviluppo web con sensibilità visiva.
+            Design & Codice
           </h2>
         </div>
 
@@ -461,8 +630,69 @@
             <span>CSS</span>
             <span>JavaScript</span>
             <span>Responsive design</span>
-            <span>SEO base</span>
-            <span>Hosting setup</span>
+            <span>SEO</span>
+            <span>Hosting + Setup</span>
+          </div>
+
+          <div class="about-visual reveal" aria-hidden="true">
+            <svg viewBox="0 0 920 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="aboutCardGradient" x1="90" y1="30" x2="860" y2="210" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="rgba(255,212,59,.20)"/>
+                  <stop offset=".5" stop-color="rgba(124,92,255,.14)"/>
+                  <stop offset="1" stop-color="rgba(34,230,168,.16)"/>
+                </linearGradient>
+                <marker
+                  id="aboutArrowHead"
+                  markerWidth="14"
+                  markerHeight="14"
+                  refX="10"
+                  refY="7"
+                  orient="auto"
+                  markerUnits="strokeWidth"
+                >
+                  <path
+                    d="M2 2L10 7L2 12"
+                    fill="none"
+                    stroke="#22e6a8"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </marker>
+              </defs>
+
+              <rect x="18" y="24" width="884" height="172" rx="30" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.08)"/>
+
+              <rect x="54" y="54" width="290" height="112" rx="22" fill="url(#aboutCardGradient)" stroke="rgba(255,255,255,.08)"/>
+              <circle cx="82" cy="81" r="7" fill="rgba(255,255,255,.35)"/>
+              <circle cx="104" cy="81" r="7" fill="rgba(255,255,255,.2)"/>
+              <circle cx="126" cy="81" r="7" fill="rgba(255,255,255,.15)"/>
+
+              <rect x="82" y="102" width="94" height="12" rx="6" fill="#f4f3ef" opacity=".88"/>
+              <rect x="82" y="124" width="204" height="10" rx="5" fill="#f4f3ef" opacity=".24"/>
+
+              <rect x="392" y="58" width="196" height="52" rx="18" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.09)"/>
+              <path d="M424 84H470" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
+              <path d="M480 84H556" stroke="rgba(255,255,255,.24)" stroke-width="5" stroke-linecap="round"/>
+
+              <rect x="392" y="122" width="122" height="40" rx="20" fill="rgba(255,212,59,.08)" stroke="rgba(255,212,59,.22)"/>
+              <path d="M426 142H480" stroke="#ffd43b" stroke-width="4" stroke-linecap="round"/>
+
+              <rect x="610" y="58" width="248" height="104" rx="22" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.09)"/>
+              <path d="M644 88L698 88" stroke="#22e6a8" stroke-width="5" stroke-linecap="round"/>
+              <path d="M644 112H814" stroke="rgba(255,255,255,.22)" stroke-width="4" stroke-linecap="round"/>
+              <path d="M644 132H776" stroke="rgba(255,255,255,.16)" stroke-width="4" stroke-linecap="round"/>
+
+              <path
+                d="M330 150C386 184 475 192 560 164"
+                stroke="#22e6a8"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-dasharray="10 10"
+                marker-end="url(#aboutArrowHead)"
+              />
+            </svg>
           </div>
         </div>
       </div>
@@ -554,7 +784,7 @@
             </a>
 
             <a
-              href="https://github.com/tommy-bagnolini"
+              href="https://github.com/acetheberliner"
               target="_blank"
               rel="noopener noreferrer"
             >
