@@ -523,6 +523,10 @@ h3 {
   background: rgba(46, 230, 166, .22);
 }
 
+.work-visual.buffetti::after {
+  background: rgba(0, 88, 255, .24);
+}
+
 .browser-bar {
   display: flex;
   gap: 8px;
