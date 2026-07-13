@@ -38,6 +38,11 @@
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <div class="noise"></div>
   <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="ambient-orbs" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="nav-wipe" aria-hidden="true"><span>Let's go</span></div>
+  <div class="section-dots" id="sectionDots" aria-label="Avanzamento pagina"></div>
 
   <header class="site-header" id="siteHeader">
     <a href="#home" class="brand" aria-label="Torna alla home">
@@ -75,7 +80,7 @@
       <span>Parliamone</span>
     </a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Apri menu">
+    <button class="menu-btn" id="menuBtn" aria-label="Apri menu" aria-controls="mobileMenu" aria-expanded="false">
       <i data-lucide="menu"></i>
     </button>
   </header>
@@ -112,7 +117,7 @@
         <div class="hero-copy reveal">
           <p class="eyebrow">Frontend • Landing page • Siti vetrina</p>
 
-          <h1>
+          <h1 data-split>
             Ti serve un sito web? Scoprilo 
           </h1>
 
@@ -194,6 +199,11 @@
           <span>SEO base</span>
           <span>Hosting setup</span>
         </div>
+      </div>
+
+      <div class="mobile-scroll-cue" aria-hidden="true">
+        <span>Scorri per esplorare</span>
+        <i></i>
       </div>
     </section>
 
